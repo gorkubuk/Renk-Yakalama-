@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#667eea">
+    <title>Renk Yakalama Oyunu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>🎨 Renk Yakalama Oyunu</h1>
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="label">Skor:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">Süre:</span>
+                    <span id="timer">60</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">Hedef Renk:</span>
+                    <span id="target-color" class="color-box"></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-area" id="game-area">
+            <div class="start-screen" id="start-screen">
+                <h2>Renk Yakalama Oyunu</h2>
+                <p>Hedef renkteki baloncukları yakalayın!</p>
+                <p class="instructions">Ekranda beliren renkli baloncuklardan <strong>hedef renkteki</strong> olanları dokunun/tıklayın.</p>
+                <button id="start-btn" class="start-button">Oyunu Başlat</button>
+            </div>
+        </div>
+        
+        <div class="game-over-screen" id="game-over-screen" style="display: none;">
+            <h2>Oyun Bitti!</h2>
+            <p class="final-score">Final Skorunuz: <span id="final-score">0</span></p>
+            <button id="restart-btn" class="start-button">Tekrar Oyna</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
